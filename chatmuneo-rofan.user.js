@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         챗문어 로판 AI
 // @namespace    chat-muneo
-// @version      1.4
+// @version      1.4.1
 // @description  로판 AI에 라이트 모드를 켜고 배경색을 조절해요. 신작을 한눈에 펼치고, 제작자 차단과 즐겨찾기도 메뉴에 넣어 줘요.
 // @match        https://rofan.ai/*
 // @icon         data:image/png;base64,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
@@ -1012,6 +1012,7 @@
   // 카드는 사이트가 직접 그리므로 눌렀을 때 뜨는 창이나 차단도 원래대로 동작합니다.
   const NEW_GRID = (() => {
     const PAGE_SIZE = 20;
+    const MAX_EMPTY = 5; // 보여 줄 캐릭터가 없는 쪽이 이만큼 이어지면 그만 찾습니다.
     const AUTO_DAYS = 7.5; // 스크롤만으로 이어서 불러올 기간. 더 예전 것은 버튼으로 봅니다.
     const GRID = "data-mn-new-grid";
     const LOADING = "data-mn-new-loading";
@@ -1065,32 +1066,35 @@
       current.hasFailed = false;
       updateFooter(current);
 
-      // 보는 도중 차단해서 카드가 빠졌으면 다음 쪽이 그만큼 당겨지므로, 지금 쪽도 다시 받습니다.
-      const lists = current.queue.lastRenderedState;
-      const count = isOurs(lists) ? lists.day1Bots.length : 0;
-      const pages = count < current.count ? [current.page, current.page + 1] : [current.page + 1];
-
       try {
-        const results = await Promise.all(pages.map(fetchPage));
-        if (session !== current) return;
-        const bots = results.flat();
-        current.page = pages.at(-1);
-        current.isDone = results.at(-1).length < PAGE_SIZE;
-        const oldest = bots.length ? new Date(bots.at(-1).created) : 0;
-        current.isPastWeek = Date.now() - oldest > AUTO_DAYS * 864e5;
+        // 사이트는 한 쪽(20명)을 뽑은 뒤 차단한 제작자를 빼고 보내 줍니다.
+        // 그래서 20명보다 적게 오거나 하나도 안 와도 마지막 쪽이 아닐 수 있습니다.
+        // (함께 오는 전체 인원수도 실제와 달라 쓰지 않습니다.)
+        let fresh = [];
+        for (let empty = 0; !fresh.length && !current.isDone; empty++) {
+          const bots = await fetchPage(current.page + 1);
+          if (session !== current) return;
+          current.page += 1;
+          if (bots.length) {
+            const oldest = new Date(bots.at(-1).created);
+            current.isPastWeek = Date.now() - oldest > AUTO_DAYS * 864e5;
+          }
+          // 불러오는 사이 새 캐릭터가 올라오면 목록이 밀려 같은 캐릭터가 또 올 수 있습니다.
+          fresh = bots.filter((bot) => bot?.bot_id && !current.ids.has(bot.bot_id));
+          current.isDone = !fresh.length && empty + 1 >= MAX_EMPTY;
+        }
 
-        // 불러오는 사이 새 캐릭터가 올라오면 목록이 밀려 같은 캐릭터가 또 올 수 있습니다.
-        const fresh = bots.filter((bot) => bot?.bot_id && !current.ids.has(bot.bot_id));
         fresh.forEach((bot) => {
           current.ids.add(bot.bot_id);
           known.add(bot);
         });
-        current.count = count + fresh.length;
-        current.queue.dispatch((lists) => ({
-          day1Bots: isOurs(lists) ? [...lists.day1Bots, ...fresh] : fresh,
-          day3Bots: [],
-          day7Bots: []
-        }));
+        if (fresh.length) {
+          current.queue.dispatch((lists) => ({
+            day1Bots: isOurs(lists) ? [...lists.day1Bots, ...fresh] : fresh,
+            day3Bots: [],
+            day7Bots: []
+          }));
+        }
       } catch {
         current.hasFailed = true;
       } finally {
@@ -1195,7 +1199,6 @@
         queue,
         original: lists,
         page: 0,
-        count: 0, // 펼쳐 둔 카드 수
         ids: new Set(),
         footer: makeFooter()
       };
